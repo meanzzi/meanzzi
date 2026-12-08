@@ -1,6 +1,8 @@
 ### Hi, I'm Minji 👋
 
-Developer studying frontend development in my side projects — mainly React and TypeScript.
+Developer interested in building and maintaining web applications.
+
+I mainly work with React and TypeScript in personal projects, while gaining hands-on experience in web development and database management in professional environments.
 
 ---
 
